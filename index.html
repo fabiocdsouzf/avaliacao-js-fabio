@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerar pedido</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="cartao">
+    <header class="topo">
+      <p class="etiqueta">Pedido de venda</p>
+      <h1>Gerar pedido</h1>
+      <p class="autor">Fábio Costa de Souza Filho</p>
+      <p class="lead">Informe o cliente, o produto e a quantidade. O resumo calcula desconto, frete e a data de vencimento.</p>
+    </header>
+
+    <form id="form-pedido" novalidate>
+      <div class="campo">
+        <label for="cliente">Nome do cliente</label>
+        <input type="text" id="cliente" placeholder="Ex.: Maria Silva">
+      </div>
+
+      <div class="campo">
+        <label for="cpf">CPF</label>
+        <input type="text" id="cpf" placeholder="000.000.000-00" inputmode="numeric">
+      </div>
+
+      <div class="campo">
+        <label for="produto">Produto</label>
+        <input type="text" id="produto" placeholder="Ex.: Caderno">
+      </div>
+
+      <div class="campo">
+        <label for="preco">Preço</label>
+        <input type="text" id="preco" placeholder="R$ 34,99">
+      </div>
+
+      <div class="campo">
+        <label for="quantidade">Quantidade</label>
+        <input type="number" id="quantidade" placeholder="1" inputmode="numeric">
+      </div>
+
+      <button type="submit">Gerar pedido</button>
+      <p id="erro"></p>
+    </form>
+
+    <section id="resultado"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
